@@ -784,6 +784,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Tweenery](https://tweenery.com/)  
    Tweenery is an AI agent that turns an idea or a post you like into a ready-to-post Instagram carousel or TikTok slideshow. Free plan available.
 
+- [SocialEcho](https://www.socialecho.net/)  
+   AI workspace for publishing, engagement, listening and analytics across 11 social platforms, including Instagram, TikTok, X, YouTube and LinkedIn.
+
 ---
 
 ### 💸 Crypto
@@ -804,6 +807,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [DataLab](https://www.datalab.to)  
    We train AI models for OCR, layout analysis, PDF to markdown, and more. They're state of the art, easy to use, and open source.
+
+- [MangaTranslate](https://www.mangatranslate.com/)  
+   OCR-based translation of manga, comics, images and PDFs, with batch processing, automatic typesetting and an online editor for reviewing dialogue and layout.
 
 ---
 
@@ -1200,6 +1206,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [Scalekit](https://www.scalekit.com/)  
    AI agent integrations platform and MCP gateway that connects AI agents to 1,100+ apps and 55,000+ tools, with each call made on behalf of the end user, tools scoped per agent and every call logged.
+
+- [CorpusIQ](https://www.corpusiq.io/)  
+   Open-source MCP server that gives AI agents access to business data from Stripe, Google Analytics, Shopify, QuickBooks, HubSpot and other services.
 
 ---
 
