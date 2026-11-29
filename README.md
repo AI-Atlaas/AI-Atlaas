@@ -622,6 +622,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [bugfree.ai](https://bugfree.ai/)  
    An advanced AI-powered platform designed to practice and prepare for system design and behavioral interviews, by combining a vast question library, detailed feedback, and interactive AI-powered mock interviews.
 
+- [CareerBldr](https://careerbldr.com)  
+   AI resume and cover letter builder that tailors your resume to each job description. Paid, from $9/mo with a 3-day free trial.
+
 ---
 
 ### 📊 Data & Monitoring
