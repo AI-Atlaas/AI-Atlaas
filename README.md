@@ -625,6 +625,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [CareerBldr](https://careerbldr.com)  
    AI resume and cover letter builder that tailors your resume to each job description. Paid, from $9/mo with a 3-day free trial.
 
+- [Aethel](https://aethel.pro/practice)  
+   Free interview practice for developers and other roles: pick a role and level, answer, and get an instant check that quotes your own words, with optional AI feedback. No account needed.
+
 ---
 
 ### 📊 Data & Monitoring
