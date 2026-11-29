@@ -622,6 +622,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [bugfree.ai](https://bugfree.ai/)  
    An advanced AI-powered platform designed to practice and prepare for system design and behavioral interviews, by combining a vast question library, detailed feedback, and interactive AI-powered mock interviews.
 
+- [CareerBldr](https://careerbldr.com)  
+   AI resume and cover letter builder that tailors your resume to each job description. Paid, from $9/mo with a 3-day free trial.
+
 - [Aethel](https://aethel.pro/practice)  
    Free interview practice for developers and other roles: pick a role and level, answer, and get an instant check that quotes your own words, with optional AI feedback. No account needed.
 
@@ -764,6 +767,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [Asyntai](https://asyntai.com)  
    AI chatbot for your website that answers visitors from your own pages, documents and products, captures leads, and hands the chat to a human when needed.
+
+- [Genaya](https://www.genaya.com)  
+   One app and one AI that run a service business: an AI receptionist for calls, texts and chats, plus scheduling, CRM, estimates, invoices and payments.
 
 ---
 
