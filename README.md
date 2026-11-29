@@ -762,6 +762,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Asyntai](https://asyntai.com)  
    AI chatbot for your website that answers visitors from your own pages, documents and products, captures leads, and hands the chat to a human when needed.
 
+- [Genaya](https://www.genaya.com)  
+   One app and one AI that run a service business: an AI receptionist for calls, texts and chats, plus scheduling, CRM, estimates, invoices and payments.
+
 ---
 
 ### 📱 Social Media Tools
