@@ -1079,6 +1079,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [MartLLM](https://martllm.com/)  
    One OpenAI- and Anthropic-compatible API for text, image, video, music and speech models from many providers.
 
+- [Morse](https://trymorse.ai/inference)  
+   OpenAI-compatible API whose catalog leads with uncensored open-weight models (GLM, DeepSeek, Kimi, Gemma) alongside standard ones. Private, with zero data retention on every model; pay-as-you-go credits.
+
 ---
 
 ### 📒 Libraries
