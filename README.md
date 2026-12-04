@@ -229,6 +229,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [kdpbook.io](https://kdpbook.io)  
    Vibe publishing for Amazon KDP: describe a book in a chat and get it written, illustrated and typeset, with the print PDF, full-wrap cover, Kindle eBook and listing ready to upload. 2,000 free credits at signup, no card.
 
+- [Yovid](https://yovid.ai/)  
+   AI video generator for text-to-video, image-to-video and video-to-video, with Seedance, Kling, Veo, Hailuo and Wan models on one credit balance. First clip without sign-up; free credits after registration.
+
 #### Image Generator
 
 - [Midjourney](https://www.midjourney.com/)  
