@@ -842,6 +842,7 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [Coda One](https://www.codaone.ai/)  
    Free AI detector with no daily limit and no signup, plus an AI humanizer, rewriter and grammar checker.
+
 - [AssetFeed AI Content Detector](https://assetfeed.com/ai-content-detector)  
    Estimates how much of an English text (50+ words) reads as AI-written, passage by passage; also available through an API and MCP. A probabilistic estimate, not proof.
 
