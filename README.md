@@ -106,6 +106,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Whizi](https://whizi.io)  
    Chat with GPT, Claude, Gemini, Grok, DeepSeek and 280+ AI models in one app, with image and video generation, chat with files and deep research. Paid, with a free trial; on web, iOS and Android.
 
+- [GPTBot.uz](https://gptbot.uz/en/)  
+   AI chat in Uzbek and Russian that runs in a web browser: 3 free trial answers, then a paid package. Independent service, not affiliated with OpenAI.
+
 ---
 
 ### 🎯 Productivity
