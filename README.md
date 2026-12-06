@@ -1085,6 +1085,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Morse](https://trymorse.ai/inference)  
    OpenAI-compatible API whose catalog leads with uncensored open-weight models (GLM, DeepSeek, Kimi, Gemma) alongside standard ones. Private, with zero data retention on every model; pay-as-you-go credits.
 
+- [NotHoly](https://notholy.com)  
+   OpenAI- and Anthropic-compatible API serving abliterated models for offensive security work (pentest, bug bounty, reverse engineering, malware analysis). Public model list at api.notholy.com/v1/models; prepaid credits.
+
 ---
 
 ### 📒 Libraries
