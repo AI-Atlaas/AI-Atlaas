@@ -394,6 +394,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [FastScribe](https://fastscribe.org/)  
    Transcribes recorded video and audio into editable text with speaker labels and exports timestamped subtitles as SRT files.
 
+- [Yovid](https://yovid.ai/)  
+   AI video generator for text-to-video, image-to-video and video-to-video, with Seedance, Kling, Veo, Hailuo and Wan models on one credit balance. First clip without sign-up; free credits after registration.
+
 #### Modeling & 3D
 
 - [Genie](https://lumalabs.ai/genie)  
