@@ -1489,6 +1489,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [AsmiAI](https://asmiai.xyz)
   Independent AI tools directory with 236 reviewed and ranked AI products, 1,638 side-by-side comparisons, and a free AI-powered tool advisor.
 
+- [Free LLM API Hub](https://freellmapihub.com/)  
+   Open dataset (MIT) of free tiers and trial credits for LLM APIs, each entry dated and sourced to the provider's docs, with a no-auth JSON API, CSV and llms.txt.
+
 
 ---
 
