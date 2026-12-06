@@ -1180,8 +1180,8 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [RunPod](https://www.runpod.io/)  
    Globally distributed GPU cloud built for production. Develop, train, and scale AI applications.
 
-- [Apidly Cloud](https://apidly.com/)  
-   Managed GPU servers and serverless GPU endpoints for AI, with ready-made templates and per-second billing.
+- [Apidly](https://apidly.com/)  
+   AI developer platform to build, deploy and serve AI, with ready-made templates.
 
 - [Lightning](https://lightning.ai/)  
    Code together. Prototype. Train. Deploy. Host AI web apps. From your browser - with zero setup.
