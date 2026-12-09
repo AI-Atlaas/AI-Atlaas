@@ -789,6 +789,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Genaya](https://www.genaya.com)  
    One app and one AI that run a service business: an AI receptionist for calls, texts and chats, plus scheduling, CRM, estimates, invoices and payments.
 
+- [MimikFlow](https://mimikflow.com)  
+   AI SDR that finds hot leads (buying signals, post engagers, profile visitors), works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings. Paid, 14-day free trial.
+
 ---
 
 ### 📱 Social Media Tools
