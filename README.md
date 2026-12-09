@@ -400,6 +400,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Yovid](https://yovid.ai/)  
    AI video generator for text-to-video, image-to-video and video-to-video, with Seedance, Kling, Veo, Hailuo and Wan models on one credit balance. First clip without sign-up; free credits after registration.
 
+- [Kleo AI](https://kleooai.com/)  
+   Chat-based AI studio for video, pictures, voice and music: Seedance 2.5, Kling 4.0 and Wan 3.0 videos, Nano Banana Pro pictures, voiceovers and narrated 4K films, with the exact credit price shown before each generation.
+
 #### Modeling & 3D
 
 - [Genie](https://lumalabs.ai/genie)  
