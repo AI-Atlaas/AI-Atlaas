@@ -403,6 +403,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Kleo AI](https://kleooai.com/)  
    Chat-based AI studio for video, pictures, voice and music: Seedance 2.5, Kling 4.0 and Wan 3.0 videos, Nano Banana Pro pictures, voiceovers and narrated 4K films, with the exact credit price shown before each generation.
 
+- [Vidmoat](https://vidmoat.com/)  
+   Hosted AI video editor with an editing agent: describe the edit in plain English, review it on a real multi-track timeline, then export. Also works in Telegram (@vidmoat_bot) and over MCP from Claude, ChatGPT and Cursor. Free plan available.
+
 #### Modeling & 3D
 
 - [Genie](https://lumalabs.ai/genie)  
