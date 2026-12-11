@@ -1214,6 +1214,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [DIAMOND](https://diamond-wm.github.io)  
    DIAMOND 💎 (DIffusion As a Model Of eNvironment Dreams) is a reinforcement learning agent trained entirely in a diffusion world model.
+  
+- [FrameSprite](https://www.framesprite.com/)
+   AI sprite sheet and 2D game animation generator for creating consistent multi-frame character animations with transparent export.
 
 ---
 
