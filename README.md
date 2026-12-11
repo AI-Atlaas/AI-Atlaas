@@ -1231,6 +1231,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [CorpusIQ](https://www.corpusiq.io/)  
    Open-source MCP server that gives AI agents access to business data from Stripe, Google Analytics, Shopify, QuickBooks, HubSpot and other services.
 
+- [Voice Infra by miraiminds](https://voice.miraiminds.co)  
+   Voice AI agents from ₹1/min at volume (₹1,50,000/month commitment); ₹5/min pay as you go. The agents place and answer phone calls in 10 Indian languages and Hinglish, with text-to-speech, speech-to-text and LLM APIs on the same API key. Prices exclude GST.
+
 ---
 
 ### ⚙️ AI Tools
