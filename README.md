@@ -406,6 +406,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Santa Says](https://personalizedsantavideo.io/)  
    Makes a short AI video of Santa saying a child's name and one real thing they did this year, in five languages. The script is free to read and edit before a one-time payment.
 
+- [Vidmoat](https://vidmoat.com/)  
+   Hosted AI video editor with an editing agent: describe the edit in plain English, review it on a real multi-track timeline, then export. Also works in Telegram (@vidmoat_bot) and over MCP from Claude, ChatGPT and Cursor. Free plan available.
+
 #### Modeling & 3D
 
 - [Genie](https://lumalabs.ai/genie)  
