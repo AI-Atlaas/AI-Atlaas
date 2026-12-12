@@ -1097,6 +1097,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Morse](https://trymorse.ai/inference)  
    OpenAI-compatible API whose catalog leads with uncensored open-weight models (GLM, DeepSeek, Kimi, Gemma) alongside standard ones. Private, with zero data retention on every model; pay-as-you-go credits.
 
+- [Atlara](https://atlara.ai/)  
+   Local-first, OpenAI-compatible AI API: the desktop app runs open models on your own computer, and the same API serves open models (DeepSeek, GLM, Qwen) plus Claude, GPT and Gemini in the cloud with one key; prepaid credits.
+
 ---
 
 ### 📒 Libraries
