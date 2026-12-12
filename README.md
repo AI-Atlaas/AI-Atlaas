@@ -403,6 +403,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Kleo AI](https://kleooai.com/)  
    Chat-based AI studio for video, pictures, voice and music: Seedance 2.5, Kling 4.0 and Wan 3.0 videos, Nano Banana Pro pictures, voiceovers and narrated 4K films, with the exact credit price shown before each generation.
 
+- [Santa Says](https://personalizedsantavideo.io/)  
+   Makes a short AI video of Santa saying a child's name and one real thing they did this year, in five languages. The script is free to read and edit before a one-time payment.
+
 - [Vidmoat](https://vidmoat.com/)  
    Hosted AI video editor with an editing agent: describe the edit in plain English, review it on a real multi-track timeline, then export. Also works in Telegram (@vidmoat_bot) and over MCP from Claude, ChatGPT and Cursor. Free plan available.
 
@@ -1100,6 +1103,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Morse](https://trymorse.ai/inference)  
    OpenAI-compatible API whose catalog leads with uncensored open-weight models (GLM, DeepSeek, Kimi, Gemma) alongside standard ones. Private, with zero data retention on every model; pay-as-you-go credits.
 
+- [Atlara](https://atlara.ai/)  
+   Local-first, OpenAI-compatible AI API: the desktop app runs open models on your own computer, and the same API serves open models (DeepSeek, GLM, Qwen) plus Claude, GPT and Gemini in the cloud with one key; prepaid credits.
+
 ---
 
 ### 📒 Libraries
@@ -1233,6 +1239,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [CorpusIQ](https://www.corpusiq.io/)  
    Open-source MCP server that gives AI agents access to business data from Stripe, Google Analytics, Shopify, QuickBooks, HubSpot and other services.
+
+- [Voice Infra by miraiminds](https://voice.miraiminds.co)  
+   Voice AI agents that place and answer phone calls in 10 Indian languages and Hinglish, with text-to-speech, speech-to-text and LLM APIs on the same API key.
 
 ---
 
@@ -1485,6 +1494,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [AI Tools Radar](https://aitoolsradar.com/)  
    Multilingual AI tools directory and editorial platform for discovering and comparing AI products, with models, agent skills, prompts, industry news, and newsletters.
+
+- [AITrustList](https://aitrustlist.com/)  
+   AI software directory and marketplace listings ranked by verified monthly web traffic and growth, with named-editor pros and cons and a last-verified date on every listing.
 
 - [THERE'S AN AI FOR THAT](https://theresanaiforthat.com/)  
    There is an ai for that list.
