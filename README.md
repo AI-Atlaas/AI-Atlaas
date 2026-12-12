@@ -1483,6 +1483,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [AI Tools Radar](https://aitoolsradar.com/)  
    Multilingual AI tools directory and editorial platform for discovering and comparing AI products, with models, agent skills, prompts, industry news, and newsletters.
 
+- [AITrustList](https://aitrustlist.com/)  
+   AI software directory and marketplace listings ranked by verified monthly web traffic and growth, with named-editor pros and cons and a last-verified date on every listing.
+
 - [THERE'S AN AI FOR THAT](https://theresanaiforthat.com/)  
    There is an ai for that list.
 
