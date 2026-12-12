@@ -403,6 +403,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Kleo AI](https://kleooai.com/)  
    Chat-based AI studio for video, pictures, voice and music: Seedance 2.5, Kling 4.0 and Wan 3.0 videos, Nano Banana Pro pictures, voiceovers and narrated 4K films, with the exact credit price shown before each generation.
 
+- [Santa Says](https://personalizedsantavideo.io/)  
+   Makes a short AI video of Santa saying a child's name and one real thing they did this year, in five languages. The script is free to read and edit before a one-time payment.
+
 #### Modeling & 3D
 
 - [Genie](https://lumalabs.ai/genie)  
