@@ -285,6 +285,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [AI Christmas](https://aichristmas.io/)  
    Combine 1 to 6 separate photos of family members and pets into one realistic Christmas portrait, printable 5x7 300 DPI holiday card, or 10-second animated video, with a free no-signup preview.
 
+- [UnblurImage](https://unblurimage.io/)  
+   Fix motion blur, camera shake, and out-of-focus photos online with original colors preserved: 1 free 1K export daily with no sign-up (plus a zero-upload browser Unsharp Mask mode), or 2K/4K HD and pixel-exact 4096px Fidelity mode with credits.
+
 #### UI & UX
 
 - [Diagram](https://diagram.com/)  
