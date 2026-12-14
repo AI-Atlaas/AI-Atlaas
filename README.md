@@ -415,6 +415,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Vidmoat](https://vidmoat.com/)  
    Hosted AI video editor with an editing agent: describe the edit in plain English, review it on a real multi-track timeline, then export. Also works in Telegram (@vidmoat_bot) and over MCP from Claude, ChatGPT and Cursor. Free plan available.
 
+- [HyperFrames Studio](https://hyperframes.studio/)  
+   AI video editor in the browser or as a desktop app: describe a video or drop in your own footage, and its built-in agent makes and edits it. Built on the open-source HyperFrames framework. Free plan available.
+
 #### Modeling & 3D
 
 - [Genie](https://lumalabs.ai/genie)  
