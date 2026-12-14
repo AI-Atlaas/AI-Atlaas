@@ -235,6 +235,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [kdpbook.io](https://kdpbook.io)  
    Vibe publishing for Amazon KDP: describe a book in a chat and get it written, illustrated and typeset, with the print PDF, full-wrap cover, Kindle eBook and listing ready to upload. 2,000 free credits at signup, no card.
 
+- [ImagineYourBook](https://www.imagineyourbook.com/)  
+   AI book drafting studio: plans and writes text books of roughly 5,000 to 120,000 words in many languages, with chapters, title and front cover, plus 10-second promo trailers. $0 7-day trial with a 10,000-word Small Book (payment method required), then $24.99/month.
+
 #### Image Generator
 
 - [Midjourney](https://www.midjourney.com/)  
