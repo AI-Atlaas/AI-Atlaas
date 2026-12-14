@@ -906,6 +906,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [StudyArena](https://studyarena.com)  
    Compare three AI explanations for the same study question, vote for the most helpful answer, then reveal the models. The free plan requires an account.
 
+- [Unive AI](https://unive.ai/)  
+   AI admissions tutor for US college applicants. Reviews the whole application, grades essays, estimates admission chances and finds scholarships.
+
 ---
 
 ### 🔮 Open-source & Self-hosted
