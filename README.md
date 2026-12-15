@@ -702,6 +702,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Sentione](https://sentione.com/)  
    Monitor online discussions that matter to your brand. By finding truly relevant insights with AI-based online listening and data analysis engine, you can fully manage your online brand image.
 
+- [MaxGrowth Answers](https://maxgrowth.ai/geo/)  
+   Free cross-engine AI search visibility audit across 9 Western and Chinese AI engines (ChatGPT, Gemini, Perplexity, Claude, DeepSeek, Doubao, Qwen, ERNIE, and Hunyuan), surfacing brand mentions, cited sources, and competitor gaps.
+
 - [NOAN](https://www.getnoan.com/)  
    Develop, manage and deploy your company strategy with the AI operating system for business.
 
