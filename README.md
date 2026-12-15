@@ -1370,6 +1370,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [GPT Researcher](https://gptr.dev/)  
    GPT Researcher takes care of everything from accurate source gathering to organization of research results with citations.
 
+- [AutoCat](https://autocatsol.com/)  
+   176 free browser tools for Solana traders and developers — AI token risk scan, whale and holder tracking, paper trading, PDF/image/text utilities — plus a read-only MCP server for Claude and Cursor; no wallet, key or sign-up.
+
 ---
 
 ### 🧰 Others
