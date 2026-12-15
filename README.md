@@ -880,6 +880,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Corti](https://www.corti.ai/)  
    Corti is a clinically proven AI guide that augments, automates, and analyzes virtual care and face-to-face patient engagements.
 
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com)  
+   Open 15-language evidence-based health reference directory (8 live web editions + 7 gateway locales, CC BY 4.0) with 41 free browser-private clinical & nutrition calculators, 5 installable AI agent skills (`SKILL.md`), and a zero-auth Remote MCP server (`https://healthvietnam.com/mcp`).
+
 ---
 
 ### 🗜️ Hardware
