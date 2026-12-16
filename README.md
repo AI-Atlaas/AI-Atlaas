@@ -821,6 +821,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [wisdomise](https://wisdomise.com/en)  
    Wisdomise is an AI powerhouse, driven to solve inefficiencies in web3 and decentralized economy. It aims at reconciling human and machine intelligence for the purpose of tokenizing the wisdom of crowds and democratizing DeFi for the masses.
 
+- [AutoCat](https://autocatsol.com/)  
+   Free browser tools for Solana traders and developers, including an AI token risk scan, whale and holder tracking and paper trading, plus a read-only MCP server.
+
 ---
 
 ### 🔍 OCR
@@ -1369,9 +1372,6 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [GPT Researcher](https://gptr.dev/)  
    GPT Researcher takes care of everything from accurate source gathering to organization of research results with citations.
-
-- [AutoCat](https://autocatsol.com/)  
-   176 free browser tools for Solana traders and developers — AI token risk scan, whale and holder tracking, paper trading, PDF/image/text utilities — plus a read-only MCP server for Claude and Cursor; no wallet, key or sign-up.
 
 ---
 
