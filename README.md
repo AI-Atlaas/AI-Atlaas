@@ -415,6 +415,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Vidmoat](https://vidmoat.com/)  
    Hosted AI video editor with an editing agent: describe the edit in plain English, review it on a real multi-track timeline, then export. Also works in Telegram (@vidmoat_bot) and over MCP from Claude, ChatGPT and Cursor. Free plan available.
 
+- [ClipReap](https://freeaiclipper.com/free-clipping-software)  
+   Free browser-based AI video clipper that turns YouTube videos, Twitch VODs, and podcasts into captioned 9:16 vertical clips with full-frame Title Bar and Blur Fill layouts. Free without sign-up for one video a day (up to 15 min; one clip you pick saves free at 720p with a mark); non-expiring one-time packs start at $4.99 for 60 min (1080p, no mark).
+
 #### Modeling & 3D
 
 - [Genie](https://lumalabs.ai/genie)  
