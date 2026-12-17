@@ -1136,6 +1136,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Atlara](https://atlara.ai/)  
    Local-first, OpenAI-compatible AI API: the desktop app runs open models on your own computer, and the same API serves open models (DeepSeek, GLM, Qwen) plus Claude, GPT and Gemini in the cloud with one key; prepaid credits.
 
+- [Hopscotch](https://hopscotchlabs.ai/)  
+   Canadian, OpenAI-compatible LLM router: 500+ models (GLM, Gemini, Kimi, Claude and more) through one API key, billed at each provider's API rate card.
+
 ---
 
 ### 📒 Libraries
