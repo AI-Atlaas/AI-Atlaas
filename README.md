@@ -614,6 +614,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [Amplication](https://amplication.com)  
    Quickly build, maintain, and scale backend services that embed your company’s best practices and standards. Avoid fragmented workflows and ensure your development teams follow the Golden Paths.
+
+- [A7s Builder](https://builder.a7s.ai/)  
+   MIT-licensed, agent-native full-stack AI product builder and SaaS starter for Cloudflare (Workers, D1, R2, Queues, Containers, TanStack Start, official `cf` CLI). Works with Codex, Orca, Claude Code, and Antigravity via `start.md`, includes 3 payment gateways (Waffo Pancake, Dodo Payments, Stripe) across 3 billing models, 8 built-in languages, and built-in A7s Analytics integration. [GitHub](https://github.com/A7s-AI/a7s-builder).
  
 
 #### Code Review
