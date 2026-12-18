@@ -614,6 +614,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [Amplication](https://amplication.com)  
    Quickly build, maintain, and scale backend services that embed your company’s best practices and standards. Avoid fragmented workflows and ensure your development teams follow the Golden Paths.
+
+- [Krut AI](https://krut.ai/)  
+   Krut AI turns a plain-English description into a full-stack Next.js app with Google sign-in and a PostgreSQL database, then publishes it on a krut.ai address or your own domain.
  
 
 #### Code Review
