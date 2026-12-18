@@ -496,6 +496,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [SnapMagic](https://www.snapmagic.com/)  
    Your AI Copilot for Electronics Design. Fly faster with your existing PCB design tool. Built on top of SnapMagic.
 
+- [Knit](https://knitpcb.com/en/)  
+   AI agent for PCB placement and routing in existing Altium Designer and Cadence Allegro projects. Engineers can fix component positions and review changes in the editor. Each company can request one free trial account.
+
 ---
 
 ### 👾 Code & Development
