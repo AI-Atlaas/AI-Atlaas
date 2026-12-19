@@ -817,6 +817,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
    AI SDR that finds hot leads (buying signals, post engagers, profile visitors), works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings. Paid, 14-day free trial.
 
 ---
+- [traxy](https://traxy.ai/)
+AI GTM engine for B2B teams to find people who match your ideal customer profile and run LinkedIn and email outbound with user approval and an MCP server (https://api.traxy.ai/api/v1/mcp).
+
 
 ### 📱 Social Media Tools
 
