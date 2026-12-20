@@ -161,6 +161,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [Prompt Generator](https://trypromptgenerator.com/)  
    Free prompt generator that writes prompts in the syntax of the AI tool you pick: ChatGPT, Claude, Gemini, Midjourney, Nano Banana, Veo, Sora and more. 10 free prompts a day without an account, paid plans from $9/month.
+
+- [ReMynd](https://remyndai.com)  
+   Desktop app for macOS and Windows that gives your computer local photographic memory for you and your AI agents, with local transcription, zero-retention cloud AI, and free MCP/CLI access.
 ---
 
 ### 🎧 Text to Speech
