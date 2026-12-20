@@ -816,6 +816,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [MimikFlow](https://mimikflow.com)  
    AI SDR that finds hot leads (buying signals, post engagers, profile visitors), works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings. Paid, 14-day free trial.
 
+- [Improvado AI Agent](https://improvado.io/products/ai-agent)  
+   AI agent for querying connected marketing data, comparing campaign results, and creating dashboards. Commercial product.
+
 ---
 
 ### 📱 Social Media Tools
