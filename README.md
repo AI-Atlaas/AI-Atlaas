@@ -424,6 +424,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [SpokesX](https://www.spokesx.com/)  
    AI spokesperson video creation and marketing workspace for founders and small teams: brand workspaces, reusable AIGC actors, actor spokesperson and prompt video modes (Seedance, Veo, Nano Banana 2) with upfront credit pricing, human review before publishing, and local MP4 download. Paid plans from $49/month; free browser planning tools available.
 
+- [ClipReap](https://freeaiclipper.com/free-clipping-software)  
+   Free browser-based AI video clipper that turns YouTube videos, Twitch VODs, and podcasts into captioned 9:16 vertical clips with full-frame Title Bar and Blur Fill layouts. Free without sign-up for one video a day (up to 15 min; one clip you pick saves free at 720p with a mark); non-expiring one-time packs start at $4.99 for 60 min (1080p, no mark).
+
 #### Modeling & 3D
 
 - [Genie](https://lumalabs.ai/genie)  
