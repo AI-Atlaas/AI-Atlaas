@@ -816,6 +816,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [MimikFlow](https://mimikflow.com)  
    AI SDR that finds hot leads (buying signals, post engagers, profile visitors), works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings. Paid, 14-day free trial.
 
+- [Seonix](https://seonix.ai)  
+   SEO autopilot for site owners: audits the site, finds keywords, writes articles in 50+ languages, publishes them to WordPress, Shopify, Webflow, Ghost or Wix, and checks if ChatGPT and Gemini name the brand. Free plan available.
+
 ---
 
 ### 📱 Social Media Tools
