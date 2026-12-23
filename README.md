@@ -609,6 +609,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [bolt](https://bolt.new)  
    Prompt, run, edit, and deploy full-stack web apps.s
 
+- [Taskade Genesis](https://www.taskade.com/)  
+   Builds a running app from one prompt, in a workspace with projects, AI agents and automations.
+
 - [GPT All Star](https://github.com/kyaukyuai/gpt-all-star)  
    AI-powered code generation tool for scratch development of web applications with a team collaboration of autonomous AI agents.
 
