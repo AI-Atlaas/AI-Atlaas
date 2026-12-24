@@ -649,6 +649,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Final Round AI](https://www.finalroundai.com/)  
    Interview Copilot®️ generating actionable guidance in real-time.
 
+- [InterviewWin](https://www.interviewwin.live/)  
+   Practise explaining your projects with resume-based AI prompts, a timed self-introduction builder and a free peer interview scorecard.
+
 - [Interview with AI](https://interviewwith.ai/)  
    Create a personalized interview preparation roadmap for the job description you pasted, see what you need to learn, solve quizzes, practice with AI like an actual online interview, and get a feedback at the end.
 
