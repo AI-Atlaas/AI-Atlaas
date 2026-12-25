@@ -1552,6 +1552,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Kelyx AI](https://kelyxai.com/)  
    Free site to read, watch and share AI-made comics, books, music, films and art, with guides on how each kind is made and free browser tools for prompts, aspect ratios and lyrics.
 
+- [TiorAI](https://tiorai.com/)  
+   English-language AI tools directory with side-by-side comparisons, a prompt library and a glossary.
+
 ---
 
 ## Contribution
