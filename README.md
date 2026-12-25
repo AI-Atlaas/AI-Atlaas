@@ -161,6 +161,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [Prompt Generator](https://trypromptgenerator.com/)  
    Free prompt generator that writes prompts in the syntax of the AI tool you pick: ChatGPT, Claude, Gemini, Midjourney, Nano Banana, Veo, Sora and more. 10 free prompts a day without an account, paid plans from $9/month.
+
+- [RAMen](https://getramenai.com/)  
+   One memory for the AI assistants you use: a note saved in Claude can be recalled in ChatGPT, Gemini CLI or Cursor. Its free browser tools turn an AI answer into a Word, PDF, Excel or PowerPoint file, with no account.
 ---
 
 ### 🎧 Text to Speech
