@@ -1361,6 +1361,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Kunavo](https://kunavo.com/)
    Usage-based API gateway for Claude and GPT models. Developers can switch models by ID in an OpenAI-compatible Chat Completions client and compare input and output token prices.
 
+- [TrustedRouter](https://trustedrouter.com/?utm_source=ai-atlaas)  
+   Hosted OpenAI-compatible LLM router: one API key for models from Anthropic, OpenAI, Google, DeepSeek, Qwen and others, with provider fallback and gateways that run in attested confidential-computing enclaves; prepaid credits.
+
 - [ultralytics](https://docs.ultralytics.com)  
    YOLO11 is built on cutting-edge advancements in deep learning and computer vision, offering unparalleled performance in terms of speed and accuracy. Its streamlined design makes it suitable for various applications and easily adaptable to different hardware platforms, from edge devices to cloud APIs.
 
