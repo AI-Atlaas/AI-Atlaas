@@ -291,6 +291,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [UnblurImage](https://unblurimage.io/)  
    Fix motion blur, camera shake and out-of-focus photos online while preserving the original colors, with a browser-only sharpening mode that needs no upload.
 
+- [ImgAI](https://imgai.ai/)\
+   Upload a product photo and describe a setting to generate new listing images with the same item.
+
 #### UI & UX
 
 - [Diagram](https://diagram.com/)  
