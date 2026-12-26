@@ -643,8 +643,8 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [AIApply](https://aiapply.co/)  
    AIApply helps job seekers land more jobs quicker with the power of AI. Our Job Application Kit Generator is one of our tools that creates custom cover letters, rewrites resumes, and generates follow-up emails.
 
-- [Interview Warmup](https://grow.google/certificates/interview-warmup/)  
-   A quick way to prepare for your next interview. Practice key questions, get insights about your answers, and get more comfortable interviewing.
+- [Interview Practice](https://interviewwhisperer.app/tools/interview-practice)  
+   Answer interview questions from 15 fields out loud, then see your words, time, pace and filler words, and let AI write a stronger version from your own facts.
 
 - [Final Round AI](https://www.finalroundai.com/)  
    Interview Copilot®️ generating actionable guidance in real-time.
