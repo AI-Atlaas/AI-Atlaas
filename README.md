@@ -238,6 +238,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [ImagineYourBook](https://www.imagineyourbook.com/)  
    AI book drafting studio: plans and writes text books of roughly 5,000 to 120,000 words in many languages, with chapters, title and front cover, plus 10-second promo trailers. $0 7-day trial with a 10,000-word Small Book (payment method required), then $24.99/month.
 
+- [KDPanda](https://kdpanda.com)  
+   Turns one idea into a finished book for Amazon KDP: novels, picture books, coloring books and puzzle books, with print-ready pages and cover. Free plan with a watermark.
+
 #### Image Generator
 
 - [Midjourney](https://www.midjourney.com/)  
