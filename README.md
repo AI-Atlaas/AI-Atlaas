@@ -1378,6 +1378,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [TrustedRouter](https://trustedrouter.com/?utm_source=ai-atlaas)  
    Hosted OpenAI-compatible LLM router: one API key for models from Anthropic, OpenAI, Google, DeepSeek, Qwen and others, with provider fallback and gateways that run in attested confidential-computing enclaves; prepaid credits.
 
+- [NodeHelix](https://nodehelix.io/)  
+   OpenAI-compatible API for DeepSeek, GLM and Seed chat models, Seedream images and Seedance video. Usage is billed per call from a prepaid rupiah balance topped up by QRIS or bank transfer.
+
 - [ultralytics](https://docs.ultralytics.com)  
    YOLO11 is built on cutting-edge advancements in deep learning and computer vision, offering unparalleled performance in terms of speed and accuracy. Its streamlined design makes it suitable for various applications and easily adaptable to different hardware platforms, from edge devices to cloud APIs.
 
