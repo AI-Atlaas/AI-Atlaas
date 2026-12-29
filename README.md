@@ -1273,6 +1273,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Voice Infra by miraiminds](https://voice.miraiminds.co)  
    Voice AI agents that place and answer phone calls in 10 Indian languages and Hinglish, with text-to-speech, speech-to-text and LLM APIs on the same API key.
 
+- [WAR ROOM](https://getwarroom.vercel.app/)  
+   AI VP that assigns the CEO's orders to nine AI departments and keeps a shared work log. Spending, publishing and legal actions need CEO approval. Paid plans from $199/mo.
+
 ---
 
 ### ⚙️ AI Tools
