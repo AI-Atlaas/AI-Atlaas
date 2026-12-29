@@ -14,7 +14,7 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [🪄 Design & Creativity](#%F0%9F%AA%84-design--creativity)
     - [Image Generator](#image-generator)
     - [UI & UX](#ui--ux)
-    - [Viedo & Multi-Media](#viedo--multi-media)
+    - [Video & Multi-Media](#video--multi-media)
     - [Modeling & 3D](#modeling--3d)
     - [Icon](#icon)
     - [Colors](#colors)
@@ -84,9 +84,6 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [LobeHub](https://chat-preview.lobehub.com/welcome)  
    LobeChat Unlock the superpower of your brain, pioneering the new age of thinking and creating. Built for you, the Super Individual.
-
-- [Claude](https://claude.ai/login?returnTo=%2F%3F)  
-   Claude is a next generation AI assistant built for work and trained to be safe, accurate, and secure.
 
 - [Google PaLM2](https://ai.google/discover/palm2/)  
    PaLM 2 is our next generation large language model that builds on Google’s legacy of breakthrough research in machine learning and responsible AI.
@@ -162,8 +159,12 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Prompt Generator](https://trypromptgenerator.com/)  
    Free prompt generator that writes prompts in the syntax of the AI tool you pick: ChatGPT, Claude, Gemini, Midjourney, Nano Banana, Veo, Sora and more. 10 free prompts a day without an account, paid plans from $9/month.
 
+- [DailyVox](https://getdailyvox.com/?utm_source=AI-Atlaas&utm_medium=listing)  
+   Free voice journal for iPhone and Android. You talk, the phone transcribes it. No account, no server, and you can seal entries until next year.
+
 - [RAMen](https://getramenai.com/)  
    One memory for the AI assistants you use: a note saved in Claude can be recalled in ChatGPT, Gemini CLI or Cursor. Its free browser tools turn an AI answer into a Word, PDF, Excel or PowerPoint file, with no account.
+
 ---
 
 ### 🎧 Text to Speech
@@ -223,9 +224,6 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 ### 🪄 Design & Creativity
 
-- [runway](https://runwayml.com/)  
-   Tools for human imagination. A new suite of creative tools designed to turn the ideas in your head into reality. All made possible with AI models that can understand and generate worlds.
-
 - [stability.ai](https://stability.ai/)  
    Stability AI is the world’s leading open source generative AI company. We deliver breakthrough, open-access AI models with minimal resource requirements in imaging, language, code and audio.
 
@@ -240,6 +238,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [ImagineYourBook](https://www.imagineyourbook.com/)  
    AI book drafting studio: plans and writes text books of roughly 5,000 to 120,000 words in many languages, with chapters, title and front cover, plus 10-second promo trailers. $0 7-day trial with a 10,000-word Small Book (payment method required), then $24.99/month.
+
+- [KDPanda](https://kdpanda.com)  
+   Turns one idea into a finished book for Amazon KDP: novels, picture books, coloring books and puzzle books, with print-ready pages and cover. Free plan with a watermark.
 
 #### Image Generator
 
@@ -294,6 +295,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [UnblurImage](https://unblurimage.io/)  
    Fix motion blur, camera shake and out-of-focus photos online while preserving the original colors, with a browser-only sharpening mode that needs no upload.
 
+- [ImgAI](https://imgai.ai/)  
+   Upload a product photo and describe a setting to generate new listing images with the same item.
+
 #### UI & UX
 
 - [Diagram](https://diagram.com/)  
@@ -332,7 +336,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Kite](https://kite.new)  
    Kite is a design tool your AI agents and your team share. Claude, ChatGPT, Cursor or Codex connect through a hosted MCP server and draw real, editable layers in the same file your team edits live.
 
-#### Viedo & Multi-Media
+#### Video & Multi-Media
+- [LobbyClip](https://www.lobbyclip.com/)  
+   Creates short AI duo videos from two photos of friends, couples or pets. Paid one-time credits from $4.99; the limited Google-sign-in trial has time-window, capacity and availability conditions.
 
 - [Runway](https://runwayml.com/)  
    Runway is an applied AI research company shaping the next era of art, entertainment and human creativity.
@@ -382,9 +388,6 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [AI4Animation](https://github.com/sebastianstarke/AI4Animation)  
    Bringing Characters to Life with Computer Brains in Unity.
 
-- [invideoAI](https://invideo.io/)  
-   Turn any idea into an attention-grabbing video instantly with invideo AI.  
-
 - [Typeframes](https://www.typeframes.com/)  
    Create videos for YouTube, Instagram, and TikTok with simple text prompts. Our AI-powered tool transforms text into stunning videos in minutes! Boost engagement, save money, and save time with Typeframes.
 
@@ -396,9 +399,6 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [HeyGen](https://www.heygen.com)  
    Create and translate videos with AI. Produce studio-quality videos in 175 languages without a camera or crew.
-
-- [Runway](https://runwayml.com)  
-   Runway is an applied research company building the next era of art, entertainment and human creativity.
 
 - [Kling AI](https://www.klingai.com)  
    KLING AI, tools for creating imaginative images and videos, based on state-of-art generative AI methods.
@@ -615,10 +615,6 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [GPT All Star](https://github.com/kyaukyuai/gpt-all-star)  
    AI-powered code generation tool for scratch development of web applications with a team collaboration of autonomous AI agents.
 
-- [Amplication](https://amplication.com)  
-   Quickly build, maintain, and scale backend services that embed your company’s best practices and standards. Avoid fragmented workflows and ensure your development teams follow the Golden Paths.
- 
-
 #### Code Review
 
 - [CodeRabbit](https://coderabbit.ai/)  
@@ -666,6 +662,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [CareerBldr](https://careerbldr.com)  
    AI resume and cover letter builder that tailors your resume to each job description. Paid, from $9/mo with a 3-day free trial.
+
+- [JobBlynt](https://jobblynt.com/)  
+   Compares your resume with a job description, asks about the requirements it does not cover, and writes a tailored resume and cover letter from your answers. Free ATS check, one-time plans, in English, German and Thai.
 
 - [Aethel](https://aethel.pro/practice)  
    Free interview practice for developers and other roles: pick a role and level, answer, and get an instant check that quotes your own words, with optional AI feedback. No account needed.
@@ -789,9 +788,6 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Forecase](https://www.forecast.app/)  
    Forecast helps operational leaders plan, run and track projects in one place to optimize productivity and increase utilization.
 
-- [AdCreative](https://www.adcreative.ai/)  
-   Generate ad creatives that outperform your competitors.
-
 - [Spot AI](https://www.spot.ai/)  
    Spot AI builds a modern AI camera system to create safer workplaces and smarter operations for every business.
 
@@ -826,11 +822,17 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Postiz](https://postiz.com/)  
    Postiz offers everything you need to manage your social media posts, build an audience, capture leads, and grow your business.
 
+- [Sofia](https://www.sofia-post.com/en)  
+   Draft captions from product photos and review and schedule social posts through WhatsApp.
+
 - [Tweenery](https://tweenery.com/)  
    Tweenery is an AI agent that turns an idea or a post you like into a ready-to-post Instagram carousel or TikTok slideshow. Free plan available.
 
 - [SocialEcho](https://www.socialecho.net/)  
    AI workspace for publishing, engagement, listening and analytics across 11 social platforms, including Instagram, TikTok, X, YouTube and LinkedIn.
+
+- [BulkPublish](https://www.bulkpublish.com)  
+   Social media management tool to draft, schedule and publish posts across 15 networks, with a content calendar, media library, inbox and analytics, plus a hosted MCP server for AI assistants.
 
 ---
 
@@ -959,7 +961,7 @@ This is an atlas of AI tools that are available on the web. This directory conta
    A web interface for Stable Diffusion, implemented using Gradio library.
 
 - [Storm](https://github.com/stanford-oval/storm)  
-   STORM is a LLM system that writes Wikipedia-like articles from scratch based on Internet search. While the system cannot produce publication-ready articles that often require a significant number of edits, experienced Wikipedia editors have found it helpful in their pre-writing stage.
+   STORM is a LLM system that writes Wikipedia-like articles from scratch based on Internet search. While the system cannot produce publication-ready articles that often require a significant number of edits, experienced Wikipedia editors have found it helpful in their pre-writing stage. You can also try it on [its website](https://storm.genie.stanford.edu/).
 
 - [whisper](https://github.com/openai/whisper)  
    Whisper is a general-purpose speech recognition model. It is trained on a large dataset of diverse audio and is also a multitasking model that can perform multilingual speech recognition, speech translation, and language identification.
@@ -1003,9 +1005,6 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [llama3.np](https://github.com/likejazz/llama3.np)  
    llama3.np is pure NumPy implementation for Llama 3 model.
 
-- [Vila](https://github.com/Efficient-Large-Model/VILA)  
-   VILA is a visual language model (VLM) pretrained with interleaved image-text data at scale, enabling video understanding and multi-image understanding capabilities.
-
 - [Khoj](https://github.com/khoj-ai/khoj)  
    Khoj is an application that creates always-available, personal AI agents for you to extend your capabilities.
 
@@ -1015,13 +1014,10 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [AnimateAnyone](https://github.com/novitalabs/AnimateAnyone)  
    Animate Anyone: Consistent and Controllable Image-to-Video Synthesis for Character Animation.
 
-- [Open Interpreter](https://github.com/OpenInterpreter/open-interpreter)  
-   Open Interpreter lets LLMs run code (Python, Javascript, Shell, and more) locally. You can chat with Open Interpreter through a ChatGPT-like interface in your terminal by running $ interpreter after installing.
-
 - [Perplexica](https://github.com/ItzCrazyKns/Perplexica)  
    Perplexica is an open-source AI-powered searching tool or an AI-powered search engine that goes deep into the internet to find answers. Inspired by Perplexity AI, it's an open-source option that not just searches the web but understands your questions.
 
-- [Claude](https://github.com/Doriandarko/claude-engineer)  
+- [Claude Engineer](https://github.com/Doriandarko/claude-engineer)  
    Claude Engineer is an advanced interactive command-line interface (CLI) that harnesses the power of Anthropic's Claude 3 and Claude 3.5 models to assist with a wide range of software development tasks.
 
 - [Cake](https://github.com/evilsocket/cake)  
@@ -1082,7 +1078,7 @@ This is an atlas of AI tools that are available on the web. This directory conta
    HivisionIDPhotos: a lightweight and efficient AI ID photos tools.
 
 - [vllm](https://github.com/vllm-project/vllm)  
-   A high-throughput and memory-efficient inference and serving engine for LLMs.
+   A high-throughput and memory-efficient inference and serving engine for LLMs. See the [docs](https://docs.vllm.ai/en/latest/).
 
 - [AWS AI Stack](https://github.com/serverless/aws-ai-stack)
    AWS AI Stack – A ready-to-use, full-stack boilerplate project for building serverless AI applications on AWS.
@@ -1098,9 +1094,6 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [WhisperKit](https://github.com/argmaxinc/WhisperKit)  
    WhisperKit is a Swift package that integrates OpenAI's popular Whisper speech recognition model with Apple's CoreML framework for efficient, local inference on Apple devices.
-
-- [PetSpotR](https://github.com/gh-productivity-workshops/PetSpotR)  
-   Demo application that showcases a modern, cloud-native application with Codespaces and Copilot.
 
 - [Raycast-G4F](https://github.com/XInTheDark/raycast-g4f/)  
    Raycast extension to use GPT, Claude, Llama, and more... all for FREE! + Full support for custom APIs.
@@ -1120,9 +1113,6 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [Goose AI](https://goose.ai)  
    GooseAI is a fully managed NLP-as-a-Service, delivered via API. It is comparable to OpenAI in this regard. And even more, it is fully compatible with OpenAI's completion API!
-
-- [vLLM](https://docs.vllm.ai/en/latest/)  
-   vLLM is a fast and easy-to-use library for LLM inference and serving.
 
 - [IREE](https://iree.dev)  
    IREE (Intermediate Representation Execution Environment1) is an MLIR-based end-to-end compiler and runtime that lowers Machine Learning (ML) models to a unified IR that scales up to meet the needs of the datacenter and down to satisfy the constraints and special considerations of mobile and edge deployments.
@@ -1304,9 +1294,6 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [PhotoPrism](https://github.com/photoprism/photoprism)  
    PhotoPrism® is an AI-Powered Photos App for the Decentralized Web. It makes use of the latest technologies to tag and find pictures automatically without getting in your way. You can run it at home, on a private server, or in the cloud.
 
-- [Lightning AI](https://lightning.ai/)  
-   Code together. Prototype. Train. Deploy. Host AI web apps. From your browser - with zero setup.
-
 - [ComfyUI](https://github.com/comfyanonymous/ComfyUI)  
    The most powerful and modular stable diffusion GUI and backend. This ui will let you design and execute advanced stable diffusion pipelines using a graph/nodes/flowchart based interface.
 
@@ -1337,9 +1324,6 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [unriddle](https://www.unriddle.ai/)  
    Quickly find info in research papers, simplify complex topics, write with AI and keep everything organized. Save four hours on your next paper.
 
-- [Storm](https://storm.genie.stanford.edu/)  
-   STORM is a research prototype for automating the knowledge curation process. We now support human-in-the-loop!
-
 - [crawl4ai](https://github.com/unclecode/crawl4ai)  
    Crawl4AI simplifies asynchronous web crawling and data extraction, making it accessible for large language models (LLMs) and AI applications.
 
@@ -1364,11 +1348,11 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Kunavo](https://kunavo.com/)
    Usage-based API gateway for Claude and GPT models. Developers can switch models by ID in an OpenAI-compatible Chat Completions client and compare input and output token prices.
 
+- [TrustedRouter](https://trustedrouter.com/?utm_source=ai-atlaas)  
+   Hosted OpenAI-compatible LLM router: one API key for models from Anthropic, OpenAI, Google, DeepSeek, Qwen and others, with provider fallback and gateways that run in attested confidential-computing enclaves; prepaid credits.
+
 - [ultralytics](https://docs.ultralytics.com)  
    YOLO11 is built on cutting-edge advancements in deep learning and computer vision, offering unparalleled performance in terms of speed and accuracy. Its streamlined design makes it suitable for various applications and easily adaptable to different hardware platforms, from edge devices to cloud APIs.
-
-- [Deep Live Cam](https://github.com/hacksider/Deep-Live-Cam)  
-   Real-time face swap and video deepfake with a single click and only a single image.
 
 - [mistral.rs](https://github.com/EricLBuehler/mistral.rs)  
    Blazingly fast LLM inference.
@@ -1554,6 +1538,12 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [Kelyx AI](https://kelyxai.com/)  
    Free site to read, watch and share AI-made comics, books, music, films and art, with guides on how each kind is made and free browser tools for prompts, aspect ratios and lyrics.
+
+- [GoatHub 58q8](https://www.58q8.com/compare?utm_source=ai-atlaas&utm_medium=referral&utm_campaign=batch1)  
+   Chinese-language AI tool selection site: compare tools across 16 dimensions and check verified free quota, watermark, commercial-use terms and China access before paying (30 tools deeply verified, 10 marked direct-access, 24 workflow scenes).
+
+- [TiorAI](https://tiorai.com/)  
+   English-language AI tools directory with side-by-side comparisons, a prompt library and a glossary.
 
 ---
 
