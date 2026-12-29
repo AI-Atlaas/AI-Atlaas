@@ -827,6 +827,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Improvado AI Agent](https://improvado.io/products/ai-agent)  
    AI agent for querying connected marketing data, comparing campaign results, and creating dashboards. Commercial product.
 
+- [traxy](https://traxy.ai/)  
+   AI GTM engine for B2B teams to find people who match your ideal customer profile and run LinkedIn and email outbound with user approval and an MCP server (https://api.traxy.ai/api/v1/mcp).
+
 ---
 
 ### 📱 Social Media Tools
