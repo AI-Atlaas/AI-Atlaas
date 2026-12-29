@@ -621,6 +621,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [GPT All Star](https://github.com/kyaukyuai/gpt-all-star)  
    AI-powered code generation tool for scratch development of web applications with a team collaboration of autonomous AI agents.
 
+- [Krut AI](https://krut.ai/)  
+   Krut AI turns a plain-English description into a full-stack Next.js app with Google sign-in and a PostgreSQL database, then publishes it on a krut.ai address or your own domain.
+
 #### Code Review
 
 - [CodeRabbit](https://coderabbit.ai/)  
