@@ -336,6 +336,8 @@ This is an atlas of AI tools that are available on the web. This directory conta
    Kite is a design tool your AI agents and your team share. Claude, ChatGPT, Cursor or Codex connect through a hosted MCP server and draw real, editable layers in the same file your team edits live.
 
 #### Viedo & Multi-Media
+- [LobbyClip](https://www.lobbyclip.com/)  
+   Creates short AI duo videos from two photos of friends, couples or pets. Paid one-time credits from $4.99; the limited Google-sign-in trial has time-window, capacity and availability conditions.
 
 - [Runway](https://runwayml.com/)  
    Runway is an applied AI research company shaping the next era of art, entertainment and human creativity.
