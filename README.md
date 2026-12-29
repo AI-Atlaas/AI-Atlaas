@@ -161,6 +161,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [Prompt Generator](https://trypromptgenerator.com/)  
    Free prompt generator that writes prompts in the syntax of the AI tool you pick: ChatGPT, Claude, Gemini, Midjourney, Nano Banana, Veo, Sora and more. 10 free prompts a day without an account, paid plans from $9/month.
+
+- [DailyVox](https://getdailyvox.com/?utm_source=AI-Atlaas&utm_medium=listing)  
+   Free voice journal for iPhone and Android. You talk, the phone transcribes it. No account, no server, and you can seal entries until next year.
 ---
 
 ### 🎧 Text to Speech
