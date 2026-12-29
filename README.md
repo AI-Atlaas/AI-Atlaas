@@ -824,6 +824,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [MimikFlow](https://mimikflow.com)  
    AI SDR that finds hot leads (buying signals, post engagers, profile visitors), works them across LinkedIn, email and WhatsApp, finds their phone numbers for a call list, and books the meetings. Paid, 14-day free trial.
 
+- [Adspy](https://www.adspy.sh)  
+   MCP server for researching brands' public Meta and Google ads, and their organic TikTok, YouTube and Instagram posts, from Claude, ChatGPT, Claude Code or Codex. Answers come with counts and dates. Paid, from $19 a month with a 3-day trial (card required).
+
 ---
 
 ### 📱 Social Media Tools
