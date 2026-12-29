@@ -656,6 +656,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [CareerBldr](https://careerbldr.com)  
    AI resume and cover letter builder that tailors your resume to each job description. Paid, from $9/mo with a 3-day free trial.
 
+- [JobBlynt](https://jobblynt.com/)  
+   Compares your resume with a job description, asks about the requirements it does not cover, and writes a tailored resume and cover letter from your answers. Free ATS check, one-time plans, in English, German and Thai.
+
 - [Aethel](https://aethel.pro/practice)  
    Free interview practice for developers and other roles: pick a role and level, answer, and get an instant check that quotes your own words, with optional AI feedback. No account needed.
 
