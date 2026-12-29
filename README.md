@@ -624,6 +624,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Krut AI](https://krut.ai/)  
    Krut AI turns a plain-English description into a full-stack Next.js app with Google sign-in and a PostgreSQL database, then publishes it on a krut.ai address or your own domain.
 
+- [A7s Builder](https://builder.a7s.ai/)  
+   MIT-licensed, agent-native full-stack AI product builder and SaaS starter for Cloudflare (Workers, D1, R2, Queues, Containers, TanStack Start, official `cf` CLI). Works with Codex, Orca, Claude Code, and Antigravity via `start.md`, includes 3 payment gateways (Waffo Pancake, Dodo Payments, Stripe) across 3 billing models, 8 built-in languages, and built-in A7s Analytics integration. [GitHub](https://github.com/A7s-AI/a7s-builder).
+
 #### Code Review
 
 - [CodeRabbit](https://coderabbit.ai/)  
