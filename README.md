@@ -832,6 +832,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [SocialEcho](https://www.socialecho.net/)  
    AI workspace for publishing, engagement, listening and analytics across 11 social platforms, including Instagram, TikTok, X, YouTube and LinkedIn.
 
+- [BulkPublish](https://www.bulkpublish.com)  
+   Social media management tool to draft, schedule and publish posts across 15 networks, with a content calendar, media library, inbox and analytics, plus a hosted MCP server for AI assistants.
+
 ---
 
 ### 💸 Crypto
