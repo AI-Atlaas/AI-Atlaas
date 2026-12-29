@@ -1552,6 +1552,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Kelyx AI](https://kelyxai.com/)  
    Free site to read, watch and share AI-made comics, books, music, films and art, with guides on how each kind is made and free browser tools for prompts, aspect ratios and lyrics.
 
+- [GoatHub 58q8](https://www.58q8.com/compare?utm_source=ai-atlaas&utm_medium=referral&utm_campaign=batch1)  
+   Chinese-language AI tool selection site: compare tools across 16 dimensions and check verified free quota, watermark, commercial-use terms and China access before paying (30 tools deeply verified, 10 marked direct-access, 24 workflow scenes).
+
 ---
 
 ## Contribution
