@@ -255,6 +255,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [getimg.ai](https://getimg.ai/)  
    Easily generate images from text, edit photos with words, expand pictures beyond their borders, train custom AI models and much more.
 
+- [GPT Image 2](https://image-2.org/)  
+   Create posters, product packshots, thumbnails, and accurate typography with GPT Image 2. Offers 1 free daily render with no sign-up required.
+
 - [Ilus AI](https://ilus.ai/)  
    Get beautiful, stylistically consistent illustrations in minutes.
 
