@@ -824,6 +824,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Seonix](https://seonix.ai)  
    SEO autopilot for site owners: audits the site, finds keywords, writes articles in 50+ languages, publishes them to WordPress, Shopify, Webflow, Ghost or Wix, and checks if ChatGPT and Gemini name the brand. Free plan available.
 
+- [Improvado AI Agent](https://improvado.io/products/ai-agent)  
+   AI agent for querying connected marketing data, comparing campaign results, and creating dashboards. Commercial product.
+
 ---
 
 ### 📱 Social Media Tools
