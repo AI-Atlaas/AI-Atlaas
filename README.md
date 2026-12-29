@@ -1578,6 +1578,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [TiorAI](https://tiorai.com/)  
    English-language AI tools directory with side-by-side comparisons, a prompt library and a glossary.
 
+- [Collective AI Tools](https://collectiveai.tools/)
+  Open-source index of AI tools and MCP servers with pricing, API, and free-tier details, also available as a remote MCP server.
+
 ---
 
 ## Contribution
