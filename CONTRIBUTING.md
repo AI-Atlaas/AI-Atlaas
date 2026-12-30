@@ -44,6 +44,17 @@ We look at what a tool is mainly made and promoted for, not every way it could b
 
 **Free hosting addresses:** links on services such as `vercel.app`, `netlify.app` or `pages.dev` get an extra check before we merge them, because anyone can create one and they can change or disappear. We may ask who runs the tool, or whether it has its own domain. This matters most for tools that take payments or ask for sensitive information. Open-source projects and free demos are usually fine.
 
+## Keeping links up to date
+
+We check the links in the list regularly to make sure they still work and lead to the right tool:
+
+- **Moved or renamed:** we update the link, name or description.
+- **Not working:** we check again later, and remove the entry if it's still down.
+- **For sale, or now a different product:** we remove the entry.
+- **Unsafe or misleading**, such as a link that now leads to a scam or gambling site: we remove the entry right away.
+
+If your tool moves, changes or shuts down, please open a pull request to update its entry. If you find a broken link, open an issue or a pull request. A removed tool is welcome back once it works again.
+
 ## Add a tool
 
 Add your tool to the end of the section that fits best, with two spaces after the link and a blank line after the entry:
