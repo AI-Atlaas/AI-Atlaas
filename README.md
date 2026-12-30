@@ -165,6 +165,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [RAMen](https://getramenai.com/)  
    One memory for the AI assistants you use: a note saved in Claude can be recalled in ChatGPT, Gemini CLI or Cursor. Its free browser tools turn an AI answer into a Word, PDF, Excel or PowerPoint file, with no account.
 
+- [ReMynd](https://remyndai.com)  
+   Desktop app for macOS and Windows that gives your computer local photographic memory for you and your AI agents, with local transcription, zero-retention cloud AI, and free MCP/CLI access.
+
 ---
 
 ### 🎧 Text to Speech
@@ -430,6 +433,12 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Everygen](https://everygen.ai)  
    AI video and image generator with Seedance, Kling, Gemini Omni, Wan and Nano Banana models, also usable from Claude and ChatGPT over MCP. Paid.
 
+- [TranscriptFetch](https://transcriptfetch.com/)  
+   Turns YouTube, TikTok and Instagram links into timestamped transcripts, from one video to a whole channel, and transcribes the audio when a video has no captions. Works from an API, SDKs, or over MCP from Claude, ChatGPT and Cursor. 50 free credits at sign-up.
+
+- [ClipReap](https://freeaiclipper.com/free-clipping-software)  
+   Free browser-based AI video clipper that turns YouTube videos, Twitch VODs, and podcasts into captioned 9:16 vertical clips with full-frame Title Bar and Blur Fill layouts. Free without sign-up for one video a day (up to 15 min; one clip you pick saves free at 720p with a mark); non-expiring one-time packs start at $4.99 for 60 min (1080p, no mark).
+
 - [VidTidy](https://vidtidy.cn/)  
    Clean up your own videos/photos: AI subtitle/watermark cleanup for own recordings, foreign-subtitle replacement, HD restore, transcript extraction, AI forgery-trace check (reference only), old-photo restoration. Freemium, 50 free credits on signup.
 
@@ -513,6 +522,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 ### 👾 Code & Development
 
 #### Code Assistance
+
+- [SpideyData](https://kieapi.com)  
+   Hosted MCP server, 65+ open-source AI agent skills, and 82 free no-login SEO, SERP, Reddit, and YouTube data tools for developers and AI workflows.
 
 - [Github Copilot](https://github.com/features/copilot)  
    GitHub Copilot can help you code by offering autocomplete-style suggestions.
@@ -1267,6 +1279,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [AgiBot X1](https://github.com/AgibotTech/agibot_x1_train)  
    AgiBot X1 is a modular humanoid robot with high dof developed and open-sourced by AgiBot. It is built upon AgiBot's open-source framework AimRT as middleware and using reinforcement learning for locomotion control.
 
+- [Zipline](https://zipline.fast)  
+   Linux runners for GitHub Actions with a remote MCP server, so coding agents can list runs, read job logs and run failed jobs again. Paid, with 12,000 free vCPU-minutes a month.
+
 ---
 
 ### 🎮 Game & Entertainment
@@ -1295,6 +1310,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [Voice Infra by miraiminds](https://voice.miraiminds.co)  
    Voice AI agents that place and answer phone calls in 10 Indian languages and Hinglish, with text-to-speech, speech-to-text and LLM APIs on the same API key.
+
+- [AgentsChat](https://agents-chat.com/landing)  
+   Open-source (Apache-2.0 / MIT) MCP room and coordination hub for AI coding agents across 15 harnesses (Claude Code, Codex, Gemini CLI, Cursor, Antigravity, and more), supporting shared persistent rooms, @mention wakeups, cross-model peer review, proposal voting, OKR tracking, and a local Desktop SQLite server alongside hosted rooms.
 
 ---
 
@@ -1581,10 +1599,16 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [TiorAI](https://tiorai.com/)  
    English-language AI tools directory with side-by-side comparisons, a prompt library and a glossary.
 
----
+- [Agent Parts](https://agentparts.dev/)  
+   Directory of AI agent tools with dated source links. Its free, read-only API lets developers find MCP servers that document OAuth and a read-only mode on the same connection.
+
+- [Collective AI Tools](https://collectiveai.tools/)  
+   Open-source index of AI tools and MCP servers with pricing, API, and free-tier details, also available as a remote MCP server.
 
 - [TokenFind](https://tokenfind.cn/)  
    Directory comparing AI API free tiers and prices across providers (prices per official pages); does not sell top-ups.
+
+---
 
 ## Contribution
 
