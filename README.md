@@ -439,6 +439,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [ClipReap](https://freeaiclipper.com/free-clipping-software)  
    Free browser-based AI video clipper that turns YouTube videos, Twitch VODs, and podcasts into captioned 9:16 vertical clips with full-frame Title Bar and Blur Fill layouts. Free without sign-up for one video a day (up to 15 min; one clip you pick saves free at 720p with a mark); non-expiring one-time packs start at $4.99 for 60 min (1080p, no mark).
 
+- [VidTidy](https://vidtidy.cn/)  
+   Clean up your own videos/photos: AI subtitle/watermark cleanup for own recordings, foreign-subtitle replacement, HD restore, transcript extraction, AI forgery-trace check (reference only), old-photo restoration. Freemium, 50 free credits on signup.
+
 #### Modeling & 3D
 
 - [Genie](https://lumalabs.ai/genie)  
@@ -1601,6 +1604,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [Collective AI Tools](https://collectiveai.tools/)  
    Open-source index of AI tools and MCP servers with pricing, API, and free-tier details, also available as a remote MCP server.
+
+- [TokenFind](https://tokenfind.cn/)  
+   Directory comparing AI API free tiers and prices across providers (prices per official pages); does not sell top-ups.
 
 ---
 
