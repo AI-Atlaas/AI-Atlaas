@@ -165,6 +165,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [RAMen](https://getramenai.com/)  
    One memory for the AI assistants you use: a note saved in Claude can be recalled in ChatGPT, Gemini CLI or Cursor. Its free browser tools turn an AI answer into a Word, PDF, Excel or PowerPoint file, with no account.
 
+- [ReMynd](https://remyndai.com)  
+   Desktop app for macOS and Windows that gives your computer local photographic memory for you and your AI agents, with local transcription, zero-retention cloud AI, and free MCP/CLI access.
+
 ---
 
 ### 🎧 Text to Speech
