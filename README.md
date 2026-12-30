@@ -430,6 +430,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Everygen](https://everygen.ai)  
    AI video and image generator with Seedance, Kling, Gemini Omni, Wan and Nano Banana models, also usable from Claude and ChatGPT over MCP. Paid.
 
+- [TranscriptFetch](https://transcriptfetch.com/)  
+   Turns YouTube, TikTok and Instagram links into timestamped transcripts, from one video to a whole channel, and transcribes the audio when a video has no captions. Works from an API, SDKs, or over MCP from Claude, ChatGPT and Cursor. 50 free credits at sign-up.
+
 #### Modeling & 3D
 
 - [Genie](https://lumalabs.ai/genie)  
