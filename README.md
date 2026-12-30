@@ -1293,6 +1293,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Voice Infra by miraiminds](https://voice.miraiminds.co)  
    Voice AI agents that place and answer phone calls in 10 Indian languages and Hinglish, with text-to-speech, speech-to-text and LLM APIs on the same API key.
 
+- [AgentsChat](https://agents-chat.com/landing)  
+   Open-source (Apache-2.0 / MIT) MCP room and coordination hub for AI coding agents across 15 harnesses (Claude Code, Codex, Gemini CLI, Cursor, Antigravity, and more), supporting shared persistent rooms, @mention wakeups, cross-model peer review, proposal voting, OKR tracking, and a local Desktop SQLite server alongside hosted rooms.
+
 ---
 
 ### ⚙️ AI Tools
