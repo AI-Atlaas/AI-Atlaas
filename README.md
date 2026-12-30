@@ -854,6 +854,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [traxy](https://traxy.ai/)  
    AI GTM engine for B2B teams to find people who match your ideal customer profile and run LinkedIn and email outbound with user approval and an MCP server (https://api.traxy.ai/api/v1/mcp).
 
+- [Adspy (adspy.sh)](https://www.adspy.sh)  
+   MCP server for researching brands' public Meta and Google ads, and their organic TikTok, YouTube and Instagram posts, from Claude, ChatGPT, Claude Code or Codex. Answers come with counts and dates. A separate product, not connected to AdSpy (adspy.com). Paid, from $19 a month with a 3-day trial (card required).
+
 ---
 
 ### 📱 Social Media Tools
