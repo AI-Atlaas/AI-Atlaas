@@ -1,0 +1,21 @@
+name: Update the website
+
+# Starts the Site workflow in AI-Atlaas/static-site, which rebuilds ai.atlaas.net from the README.
+# SITE_TRIGGER_TOKEN is a fine-grained token for that repo with Actions set to read and write.
+on:
+  push:
+    branches: [main]
+    paths: [README.md]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  update-site:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Start the site build
+        env:
+          GH_TOKEN: ${{ secrets.SITE_TRIGGER_TOKEN }}
+        run: gh workflow run site.yml --repo AI-Atlaas/static-site --ref main
