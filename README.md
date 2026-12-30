@@ -520,6 +520,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 #### Code Assistance
 
+- [SpideyData](https://kieapi.com)  
+   Hosted MCP server, 65+ open-source AI agent skills, and 82 free no-login SEO, SERP, Reddit, and YouTube data tools for developers and AI workflows.
+
 - [Github Copilot](https://github.com/features/copilot)  
    GitHub Copilot can help you code by offering autocomplete-style suggestions.
 
