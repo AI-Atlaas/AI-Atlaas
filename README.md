@@ -678,9 +678,6 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Final Round AI](https://www.finalroundai.com/)  
    Interview Copilot®️ generating actionable guidance in real-time.
 
-- [Interview with AI](https://interviewwith.ai/)  
-   Create a personalized interview preparation roadmap for the job description you pasted, see what you need to learn, solve quizzes, practice with AI like an actual online interview, and get a feedback at the end.
-
 - [Huntr](https://huntr.co/)  
    Huntr helps you create tailored resumes and cover letters fast with AI, fill out application forms in one click, and automatically organize your job search.
 
