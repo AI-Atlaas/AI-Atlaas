@@ -1276,6 +1276,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [AgiBot X1](https://github.com/AgibotTech/agibot_x1_train)  
    AgiBot X1 is a modular humanoid robot with high dof developed and open-sourced by AgiBot. It is built upon AgiBot's open-source framework AimRT as middleware and using reinforcement learning for locomotion control.
 
+- [Zipline](https://zipline.fast)  
+   Linux runners for GitHub Actions with a remote MCP server, so coding agents can list runs, read job logs and run failed jobs again. Paid, with 12,000 free vCPU-minutes a month.
+
 ---
 
 ### 🎮 Game & Entertainment
