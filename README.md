@@ -430,6 +430,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Everygen](https://everygen.ai)  
    AI video and image generator with Seedance, Kling, Gemini Omni, Wan and Nano Banana models, also usable from Claude and ChatGPT over MCP. Paid.
 
+- [FastFaceSwap](https://fastfaceswap.live/)  
+   Real-time webcam face swap, anime/3D restyle and live outfit try-on rendered on cloud GPUs. Works in the browser or as a virtual camera in Zoom, Discord and OBS. 60-second free trial after sign-up, then paid credit packs.
+
 #### Modeling & 3D
 
 - [Genie](https://lumalabs.ai/genie)  
