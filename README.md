@@ -430,6 +430,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Everygen](https://everygen.ai)  
    AI video and image generator with Seedance, Kling, Gemini Omni, Wan and Nano Banana models, also usable from Claude and ChatGPT over MCP. Paid.
 
+- [VidTidy](https://vidtidy.cn/)  
+   Clean up your own videos/photos: AI subtitle/watermark cleanup for own recordings, foreign-subtitle replacement, HD restore, transcript extraction, AI forgery-trace check (reference only), old-photo restoration. Freemium, 50 free credits on signup.
+
 #### Modeling & 3D
 
 - [Genie](https://lumalabs.ai/genie)  
@@ -1579,6 +1582,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
    English-language AI tools directory with side-by-side comparisons, a prompt library and a glossary.
 
 ---
+
+- [TokenFind](https://tokenfind.cn/)  
+   Directory comparing AI API free tiers and prices across providers (prices per official pages); does not sell top-ups.
 
 ## Contribution
 
