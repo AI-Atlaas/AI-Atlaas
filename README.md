@@ -1590,6 +1590,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [TiorAI](https://tiorai.com/)  
    English-language AI tools directory with side-by-side comparisons, a prompt library and a glossary.
 
+- [Agent Parts](https://agentparts.dev/)  
+   Directory of AI agent tools with dated source links. Its free, read-only API lets developers find MCP servers that document OAuth and a read-only mode on the same connection.
+
 ---
 
 ## Contribution
