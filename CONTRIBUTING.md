@@ -42,6 +42,8 @@ Most AI tools are welcome, whatever their size, price or age:
 
 We look at what a tool is mainly made and promoted for, not every way it could be misused. If something is unclear, we ask first. We may remove an entry later if it changes or stops working.
 
+**Free hosting addresses:** links on services such as `vercel.app`, `netlify.app` or `pages.dev` get an extra check before we merge them, because anyone can create one and they can change or disappear. We may ask who runs the tool, or whether it has its own domain. This matters most for tools that take payments or ask for sensitive information. Open-source projects and free demos are usually fine.
+
 ## Add a tool
 
 Add your tool to the end of the section that fits best, with two spaces after the link and a blank line after the entry:
