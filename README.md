@@ -168,6 +168,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Inboxly](https://actnow.dev/inboxly)  
    Email app for Mac that puts Gmail, iCloud, QQ Mail, 163 and IMAP accounts in one inbox. It sorts, searches and summarizes mail with models that run on your Mac by default. Paid, with a 15-day trial.
 
+- [Saetta AI](https://saettaai.com/)  
+   Compares quotes, checks contracts and writes minutes, and gives back a finished Word, PDF, Excel or PowerPoint file. Free plan for chat, finished files with the paid plans from US$15 a month.
+
 ---
 
 ### 🎧 Text to Speech
@@ -573,6 +576,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [YYLO](https://github.com/yylo-dev/yylo)  
    Open-source command-line orchestrator for coding agents (Claude Code, Codex, Gemini CLI) with Kanban-driven tasks, parallel git worktrees, and typed merge flows.
+
+- [Saetta AI Code](https://saettaai.com/code.html)  
+   Coding agent for the terminal and VS Code that shows every change as a diff. Reads AGENTS.md, uses MCP servers, and can put the files of the last task back. Paid, from US$15 a month.
 
 #### Site & App Builder
 
