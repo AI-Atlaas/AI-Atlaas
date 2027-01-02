@@ -430,6 +430,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Nolyn](https://www.nolyn.ai/ai-product-video-generator)  
    Turns a product photo and an action prompt into a 5–30 second video ad. Video generation requires a paid plan.
 
+- [FastFaceSwap](https://fastfaceswap.live/)  
+   Real-time webcam face swap, anime/3D restyle and live outfit try-on rendered on cloud GPUs. Works in the browser or as a virtual camera in Zoom, Discord and OBS. 60-second free trial after sign-up, then paid credit packs.
+
 #### Modeling & 3D
 
 - [Genie](https://lumalabs.ai/genie)  
