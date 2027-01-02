@@ -433,6 +433,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [FastFaceSwap](https://fastfaceswap.live/)  
    Real-time webcam face swap, anime/3D restyle and live outfit try-on rendered on cloud GPUs. Works in the browser or as a virtual camera in Zoom, Discord and OBS. 60-second free trial after sign-up, then paid credit packs.
 
+- [GenPlenty](https://genplenty.com/)  
+   Generate a starting image or upload a photo, then describe how the subject or camera should move. The editor estimates the credits needed before rendering.
+
 #### Modeling & 3D
 
 - [Genie](https://lumalabs.ai/genie)  
