@@ -427,6 +427,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [VidTidy](https://vidtidy.cn/)  
    Clean up your own videos/photos: AI subtitle/watermark cleanup for own recordings, foreign-subtitle replacement, HD restore, transcript extraction, AI forgery-trace check (reference only), old-photo restoration. Freemium, 50 free credits on signup.
 
+- [Nolyn](https://www.nolyn.ai/ai-product-video-generator)  
+   Turns a product photo and an action prompt into a 5–30 second video ad. Video generation requires a paid plan.
+
 #### Modeling & 3D
 
 - [Genie](https://lumalabs.ai/genie)  
