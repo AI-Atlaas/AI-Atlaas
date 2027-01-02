@@ -70,7 +70,7 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Perplexity](https://perplexity.ai/)  
    Perplexity AI is a powerful research tool that uses artificial intelligence technology to gather information from multiple sources on the web and provide accurate responses to user questions in natural language. It is designed to be user-friendly, allowing smooth navigation and quick access to relevant information.
 
-- [Chatbot UI](https://www.chatbotui.com/)  
+- [Chatbot UI](https://github.com/mckaywrigley/chatbot-ui)  
    The open-source AI chat app for everyone.
 
 - [Gemini](https://deepmind.google/technologies/gemini/#introduction)  
@@ -125,9 +125,6 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Dart](https://www.itsdart.com/)  
    Project management powered by AI, Level up your team's productivity with Dart's AI sidekick.
 
-- [Modelize.ai](https://www.modelize.ai/)  
-   Modelize.ai offers "Credits" that you can use to run tasks, chat with agents, and do more exciting things on the platform.
-
 - [botpress](https://botpress.com/)  
    The first next-generation chatbot builder powered by OpenAI. Build ChatGPT-like bots for your project or business to get things done.  
 
@@ -172,14 +169,8 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 ### 🎧 Text to Speech
 
-- [LeptonAI](https://www.lepton.ai/playground/openvoice)  
-   Lepton enables developers and enterprises to run AI applications efficiently in minutes, and at a production ready scale.  
-
 - [MyShell](https://app.myshell.ai/chat)  
    Democratizing & Decentralizing AI-native apps. MyShell is a decentralized and comprehensive platform for discovering, creating, and staking AI-native apps. 
-
-- [Play.ht](https://play.ht/)  
-   Ultra realistic Text to Speech(TTS) voice. Leading AI Voice Generator. Free Unlimited downloads. Most Fluent & Conversational AI voices
 
 - [SoundHound AI](https://www.soundhound.com/)  
    SoundHound’s Voice AI Technology Processes Speech Like the Human Brain. SoundHound’s proprietary technology was built to understand the complexity of speech and interpret meaning—just like the human brain.
@@ -321,17 +312,11 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [OpenUI](https://github.com/wandb/openui)  
    OpenUI aims to make the process fun, fast, and flexible. It's also a tool we're using at W&B to test and prototype our next generation tooling for building powerful applications on top of LLM's.
 
-- [THUMB ZONE](https://www.thumb.zone/)  
-   AI Copilot for Mobile User Testing.
-
 - [userevaluation](https://www.userevaluation.com/)  
    Seamlessly convert customer data into strategic assets using our all-encompassing AI analysis toolkit.
 
 - [Userology](https://www.userology.co/)  
    Userology.co uses conversational AI to moderate usability testing sessions, helping you 10x the quality of insights much faster without human intervention. 
-
-- [Thumb Zone](https://www.thumbzone.ai)  
-   Eliminate the survival bias in your design decisions by looking into user persona, qualitative data, and user interaction.
 
 - [Roblox GUI Maker](https://robloxguimaker.dev/)
    Free AI-assisted Roblox Studio GUI planner for ScreenGui layouts, HUDs, menus, and Lua UI starter-code ideas.
@@ -354,9 +339,6 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [Synthesia](https://www.synthesia.io/)  
    Create studio-quality videos with AI avatars and voiceovers in 130+ languages. It’s as easy as making a slide deck.
-
-- [FRAMEDROP](https://www.framedrop.ai/)  
-   Framedrop is an AI tool that automatically finds the best moments in YouTube and Twitch content and turns it into short-form videos. This means no more long nights of going through your content and making TikToks/YouTube Shorts/Instagram Reels. Framedrop speeds up that process so that you can focus on what you love, creating content.
 
 - [Sora](https://openai.com/sora)  
    Sora is an AI model that can create realistic and imaginative scenes from text instructions.
@@ -473,9 +455,6 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [IconMage](https://www.iconmage.com/)  
    IconMage is an AI icon generator platform that allows you to create custom icons using a variety of styles and options. With IconMage, you can easily create icons for your website, app, or other projects.
 
-- [SVG.IO](https://svg.io/)  
-   Text prompt to SVG in less than 10 seconds.
-
 - [Arcade AI](https://www.tryarcade.co)  
    Instantly turn sketches and prompts into beautiful 3D & Game assets.
 
@@ -535,7 +514,7 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Codeium](https://codeium.com/)  
    A free AI powered toolkit for developers.
 
-- [Plandex](https://plandex.ai/)  
+- [Plandex](https://github.com/plandex-ai/plandex)  
    An open source, terminal-based AI coding engine that helps you complete large tasks, work around bad output, and maximize productivity.
 
 - [Replit AI](https://replit.com/ai)  
@@ -614,9 +593,6 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 - [Vercel AI](https://github.com/vercel/ai)  
    Build AI-powered applications with React, Svelte, Vue, and Solid. 
-
-- [FerryAPI](https://www.ferryapi.io/)  
-   OpenAI-compatible AI API gateway for cost-sensitive production apps, with prepaid usage-based pricing and developer API key management.
 
 - [Builder.ai](https://www.builder.ai/)  
    Created a new category between low-code and custom software to provide flexible, bespoke apps at the speed and cost of an off-the-shelf product.
@@ -733,9 +709,6 @@ This is an atlas of AI tools that are available on the web. This directory conta
 ---
 
 ### 👔 Business & Marketing
-
-- [Ara](https://www.quantcast.com/platform/technology/)  
-   Autonomously predicts when audiences are ready to buy, bids on the most accurate inventory, and optimizes every campaign dollar.
 
 - [Sentione](https://sentione.com/)  
    Monitor online discussions that matter to your brand. By finding truly relevant insights with AI-based online listening and data analysis engine, you can fully manage your online brand image.
@@ -1289,9 +1262,6 @@ This is an atlas of AI tools that are available on the web. This directory conta
 
 ### 🎮 Game & Entertainment
 
-- [Campfire](https://campfire.to/)  
-   Our first product is a game with LLM-based AI agents at the heart of the gameplay experience along with the tools to realize these worlds.
-
 - [DIAMOND](https://diamond-wm.github.io)  
    DIAMOND 💎 (DIffusion As a Model Of eNvironment Dreams) is a reinforcement learning agent trained entirely in a diffusion world model.
 
@@ -1351,7 +1321,7 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [MindsDB](https://mindsdb.com/)  
    MindsDB is the open-source orchestration platform connecting AI and enterprise data, helping developers customize their AI solutions.
 
-- [Chatpad](https://chatpad.ai/)  
+- [Chatpad](https://github.com/deiucanta/chatpad)  
    Not just another ChatGPT user-interface!
 
 - [Gumloop](https://www.gumloop.com/)  
@@ -1360,7 +1330,7 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Unstract](https://unstract.com/)
    No-code platform to eliminate manual processes involving unstructured data and document using the power of LLMs.
 
-- [Trieve](https://trieve.ai/)  
+- [Trieve](https://github.com/devflowinc/trieve)  
    All-in-one solution for building search, discovery, and RAG combining leading search language models + tools for tuning quality.
 
 - [FireCrawl](https://github.com/mendableai/firecrawl)  
@@ -1381,8 +1351,8 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [screenpipe](https://screenpi.pe)  
    screenpipe records your screens and mics 24/7 safely on your computer, stores it locally, and connects it to AI.
 
-- [FlowiseAI](https://flowiseai.com)  
-   Open source low-code tool for developers to build customized LLM orchestration flow & AI agents.
+- [FlowiseAI](https://github.com/FlowiseAI/Flowise)  
+   Open source low-code tool for developers to build customized LLM orchestration flow & AI agents. No longer maintained.
 
 - [FastGPT](https://tryfastgpt.ai)  
    A free, open-source, and powerful AI knowledge base platform, offers out-of-the-box data processing, model invocation, RAG retrieval, and visual AI workflows. Easily build complex LLM applications.
@@ -1411,17 +1381,11 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [mistral.rs](https://github.com/EricLBuehler/mistral.rs)  
    Blazingly fast LLM inference.
 
-- [Hypermode](https://hypermode.com/home)  
-   Write functions. Add models. Connect data. We instantly make it accurate, secure, sandboxed, and available as a scalable API. 
-
 - [Diflowy](https://diflowy.greenerai.top)  
    You can explore Dify Workflows by categories. Then you can Live Preview and Import them to Dify in Diflowy.
 
 - [Relevance AI](https://relevanceai.com)  
    From AI tools to AI agents to multi-agent teams, anyone can build and manage an entire AI workforce in one powerful visual platform.
-
-- [OmniAI](https://getomni.ai)  
-   Omni turns documents, slide decks, websites and more into the data you need. You'll never need to copy + paste data into spreadsheets again.
 
 - [CrewAI](https://www.crewai.com)  
    Streamline workflows across industries with powerful AI agents. Build and deploy automated workflows using any LLM and cloud platform.
@@ -1487,7 +1451,7 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [MiniCPM](https://github.com/OpenBMB/MiniCPM-V)  
    MiniCPM-Llama3-V 2.5: A GPT-4V Level Multimodal LLM on Your Phone.
 
-- [Scrapegraph-ai](https://github.com/VinciGit00/Scrapegraph-ai)  
+- [Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai)  
    ScrapeGraphAI is a web scraping python library that uses LLM and direct graph logic to create scraping pipelines for websites and local documents (XML, HTML, JSON, etc.).
 
 - [StreamV2V](https://github.com/Jeff-LiangF/streamv2v)  
@@ -1581,9 +1545,6 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [Hugging Face](https://huggingface.co/)  
    The AI community building the future. The platform where the machine learning community collaborates on models, datasets, and applications.
 
-- [Expify](https://www.expify.ai)
-  A comprehensive AI tools and discovery directory - [GitHub](https://github.com/kherona/expify.ai)
-  
 - [AsmiAI](https://asmiai.xyz)
   Independent AI tools directory with 236 reviewed and ranked AI products, 1,638 side-by-side comparisons, and a free AI-powered tool advisor.
 
