@@ -165,6 +165,9 @@ This is an atlas of AI tools that are available on the web. This directory conta
 - [ReMynd](https://remyndai.com)  
    Desktop app for macOS and Windows that gives your computer local photographic memory for you and your AI agents, with local transcription, zero-retention cloud AI, and free MCP/CLI access.
 
+- [Inboxly](https://actnow.dev/inboxly)  
+   Email app for Mac that puts Gmail, iCloud, QQ Mail, 163 and IMAP accounts in one inbox. It sorts, searches and summarizes mail with models that run on your Mac by default. Paid, with a 15-day trial.
+
 ---
 
 ### 🎧 Text to Speech
